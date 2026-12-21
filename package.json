@@ -1,0 +1,9 @@
+{
+  "name": "omp-bookmarks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "omp /bookmark and /bookmarks commands: bookmark prompts and answers, then browse them across projects",
+  "omp": {
+    "extensions": ["./index.ts"]
+  }
+}
