@@ -2,6 +2,8 @@
 
 Bookmark prompts and answers, then browse them across sessions and projects. A bookmark is a plain JSON file in the agent directory, so it survives restarts and outlives the session it came from.
 
+`omp` is oh-my-pi, and this is a plugin for it.
+
 ## Commands
 
 ### `/bookmark`
